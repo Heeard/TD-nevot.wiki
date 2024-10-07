@@ -1,1 +1,1 @@
-**Conflict Of Nations** est un jeu de stratégie en temps réel déveloper par DOG Productions en 2016. Le jeu à sa sortie à rapidement un grand succès du fait de ça faciliter de prise et sa stratégie très pousser.
+**Conflict Of Nations** est un jeu de stratégie en temps réel déveloper par [Dog Productions](https://doradogames.com/) en 2016. Le jeu à sa sortie à rapidement un grand succès du fait de ça faciliter de prise et sa stratégie très pousser.
