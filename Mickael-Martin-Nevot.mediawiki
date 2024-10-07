@@ -9,8 +9,8 @@ A l'âge de 5 ans il montre déjà de grande abilité scolaire à l'école prima
 <img src="https://ishvara-yoga.fr/img//local-image.jpg" alt="un bel homme" style="float:right; margin-left:10px;"/>
 
 {| class="wikitable"
-! 1988 - 1993!! 1993 - 1997!! 1997 - 2000!! 2000 - 2002!! 2002 - 2005!! 2005 - 2008!! 2008--
+! 1988 - 1993!! 1993 - 1997!! 1997 - 2000!! 2000 - 2002!! 2002 - 2005!! 2005 - 2008!! 2008-----
 |-
-| Cellule 1 || Cellule 2 || a||b || c|| d|| e
+|  Ecole Primaire (Theus)  ||  Collège Fontreyne(Gap)  || a||b || c|| d|| e
 |}
 
