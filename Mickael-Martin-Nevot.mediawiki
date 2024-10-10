@@ -31,5 +31,29 @@ En janvier 2017 il s'inscrira pour passer sa thèse qu'il passera le '''Jeudi 9 
 }}
 
 
-<span style="color:red; font-size:20px;">Texte en rouge et plus grand</span>
+= Mon Projet =
+
+'''Bienvenue sur la page de mon projet.''' Voici une brève introduction.
+
+== Objectifs ==
+
+* Développer un site web
+* Améliorer la gestion des données
+* Créer une interface utilisateur intuitive
+
+== Détails techniques ==
+
+{| class="wikitable"
+! Technologie !! Description
+|-
+| HTML || Langage pour structurer les pages web
+|-
+| CSS || Langage pour styliser les pages web
+|-
+| JavaScript || Langage pour ajouter des fonctionnalités dynamiques
+|}
+
+== Liens utiles ==
+* [[Page interne]]
+* [https://www.exemple.com Site externe]
 
