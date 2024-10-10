@@ -24,3 +24,27 @@ Parcours scolaire:
 |}
 
 En janvier 2017 il s'inscrira pour passer sa thèse qu'il passera le '''Jeudi 9 Novembre 2023 à 14:30'''. Thèse qu'il obtiendra en proposant d'appliquer la fouille de données multidimensionnelles à des données de jeux vidéo
+
+== Sommaire ==
+* [[#Introduction|Introduction]]
+* [[#Objectifs|Objectifs]]
+* [[#Détails Techniques|Détails Techniques]]
+* [[#Conclusion|Conclusion]]
+
+= Introduction =
+L'introduction du projet. Un aperçu global des objectifs et de la portée.
+
+= Objectifs =
+Voici les objectifs principaux du projet :
+* Améliorer la performance.
+* Optimiser l'expérience utilisateur.
+
+= Détails Techniques =
+Les détails techniques incluent l'utilisation de différentes technologies :
+* HTML pour la structure.
+* CSS pour la mise en forme.
+* JavaScript pour l'interactivité.
+
+= Conclusion =
+Un résumé des points abordés et des perspectives futures du projet.
+
