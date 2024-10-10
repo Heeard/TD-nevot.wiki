@@ -6,7 +6,7 @@ ________________________________________________________________________________
 == Sommaire ==
 * [[Introduction]]
 * [[#Objectifs|Objectifs]]
-* [[#Détails Techniques|Détails Techniques]]
+* [[Parcours Scolaire]]
 * [[#Conclusion|Conclusion]]
 
 ==Introduction==
