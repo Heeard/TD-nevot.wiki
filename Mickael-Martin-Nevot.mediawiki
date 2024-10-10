@@ -23,37 +23,7 @@ Parmis toute les compétence que le grand Martin Nevot possède il a aussi la ca
 
 En janvier 2017 il s'inscrira pour passer sa thèse qu'il passera le '''Jeudi 9 Novembre 2023 à 14:30'''. Thèse qu'il obtiendra en proposant d'appliquer la fouille de données multidimensionnelles à des données de jeux vidéo
 
-{{Infobox
-| titre= Titre de l'infobox
-| Image = ![20240906_233219](https://github.com/user-attachments/assets/2c4c41e3-9e72-45a1-ae62-78c3d14ed744)
-| légende       = Légende de l'image
-| autres_infos  = Informations supplémentaires
+{{GenericBox|Contents=
+Salut les terriens
 }}
-
-
-= Mon Projet =
-
-'''Bienvenue sur la page de mon projet.''' Voici une brève introduction.
-
-== Objectifs ==
-
-* Développer un site web
-* Améliorer la gestion des données
-* Créer une interface utilisateur intuitive
-
-== Détails techniques ==
-
-{| class="wikitable"
-! Technologie !! Description
-|-
-| HTML || Langage pour structurer les pages web
-|-
-| CSS || Langage pour styliser les pages web
-|-
-| JavaScript || Langage pour ajouter des fonctionnalités dynamiques
-|}
-
-== Liens utiles ==
-* [[Page interne]]
-* [https://www.exemple.com Site externe]
 
