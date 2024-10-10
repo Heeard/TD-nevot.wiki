@@ -29,3 +29,7 @@ En janvier 2017 il s'inscrira pour passer sa thèse qu'il passera le '''Jeudi 9 
 | légende       = Légende de l'image
 | autres_infos  = Informations supplémentaires
 }}
+
+
+<span style="color:red; font-size:20px;">Texte en rouge et plus grand</span>
+
