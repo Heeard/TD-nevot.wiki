@@ -21,6 +21,22 @@ En janvier 2017 il s'inscrira pour passer sa thèse qu'il passera le '''Jeudi 9 
 ==Occupation==
 Le très grand Martin Nevot est aussi un grand fan de jeu de rôle, il participe d'ailleurs activement dans la communauté des jeux de rôle en par exemple finançant des projets participatif
 
+==Voyage==
+{| class="infobox" style="width: 200px; border: 1px solid #aaa; background-color: #f9f9f9;"
+|-
+! colspan="2" style="text-align:center; background-color: #b0c4de;" | '''Titre de l'infobox'''
+|-
+| Image :
+| [[Fichier:image.jpg|200px|center|Légende]]
+|-
+| Description :
+| Texte descriptif ici.
+|-
+| Information clé :
+| Valeur de l'information
+|}
+
+
 ==Bonus==
 
 Parmis toute les compétence que le grand Martin Nevot possède il a aussi la casquette de prof de Yoga qu'il porte depuis 2018. Pour y parvenir il a suivi les enseignement de Michel Alibert de Lucette, il se révèlera rapidement être un véritable génie !!!
