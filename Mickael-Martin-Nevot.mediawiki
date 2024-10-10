@@ -18,11 +18,16 @@ Parcours scolaire:
 
 En janvier 2017 il s'inscrira pour passer sa thèse qu'il passera le '''Jeudi 9 Novembre 2023 à 14:30'''. Thèse qu'il obtiendra en proposant d'appliquer la fouille de données multidimensionnelles à des données de jeux vidéo
 
-* Élément de liste à puce 1
-* Élément de liste à puce 2
-** Sous-élément de liste à puce
+### Sommaire
 
-# Élément de liste numérotée 1
-# Élément de liste numérotée 2
-## Sous-élément numéroté
+- [Introduction](#introduction)
+  * [Terrain](#terrain)
+- [Ressource et production](#ressource-et-production)
+  * [Marché](#marché)
+- [Recherche et doctrine](#recherche-et-doctrine)
+- [Combat](#combat)
+- [Diplomatie](#Diplomatie)
 
+
+
+## Introduction
