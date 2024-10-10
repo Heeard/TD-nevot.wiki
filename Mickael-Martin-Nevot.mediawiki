@@ -20,14 +20,4 @@ En janvier 2017 il s'inscrira pour passer sa thèse qu'il passera le '''Jeudi 9 
 
 ### Sommaire
 
-- [Introduction](#introduction)
-  * [Terrain](#terrain)
-- [Ressource et production](#ressource-et-production)
   * [Marché](#marché)
-- [Recherche et doctrine](#recherche-et-doctrine)
-- [Combat](#combat)
-- [Diplomatie](#Diplomatie)
-
-
-
-## Introduction
