@@ -22,18 +22,21 @@ En janvier 2017 il s'inscrira pour passer sa thèse qu'il passera le '''Jeudi 9 
 Le très grand Martin Nevot est aussi un grand fan de jeu de rôle, il participe d'ailleurs activement dans la communauté des jeux de rôle en par exemple finançant des projets participatif
 
 ==Voyage==
-{| class="infobox" style="width: 200px; border: 1px solid #aaa; background-color: #f9f9f9;"
+{| class="infobox"
 |-
-! colspan="2" style="text-align:center; background-color: #b0c4de;" | '''Titre de l'infobox'''
+! colspan="2" | '''Pays visité'''
 |-
-| Image :
-| [[Fichier:image.jpg|200px|center|Légende]]
+| [[Asie]]
+| Chine, Japon, Turquie
 |-
-| Description :
-| Texte descriptif ici.
+| Europe
+| Autriche, Pologne, Belgique, Bulgarie, Espagne, France, 
 |-
-| Information clé :
-| Valeur de l'information
+| Océanie
+| Nouvelle-Calédonie
+|-
+| Océanie
+| Nouvelle-Calédonie
 |}
 
 
