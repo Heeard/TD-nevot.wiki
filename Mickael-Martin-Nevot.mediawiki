@@ -25,9 +25,7 @@ En janvier 2017 il s'inscrira pour passer sa thèse qu'il passera le '''Jeudi 9 
 
 {{Infobox
 | titre= Titre de l'infobox
+| Image = ![20240906_233219](https://github.com/user-attachments/assets/2c4c41e3-9e72-45a1-ae62-78c3d14ed744)
 | légende       = Légende de l'image
 | autres_infos  = Informations supplémentaires
 }}
-<div style="border:1px solid #000; padding:10px;">
-Ce texte a une bordure.
-</div>
