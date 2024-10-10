@@ -28,3 +28,6 @@ En janvier 2017 il s'inscrira pour passer sa thèse qu'il passera le '''Jeudi 9 
 | légende       = Légende de l'image
 | autres_infos  = Informations supplémentaires
 }}
+<div style="border:1px solid #000; padding:10px;">
+Ce texte a une bordure.
+</div>
