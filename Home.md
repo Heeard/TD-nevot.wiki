@@ -2,9 +2,6 @@
 |-
 ! colspan="2" style="text-align:center; background-color: #b0c4de;" | '''Titre de l'infobox'''
 |-
-| Image :
-| [[Fichier:image.jpg|200px|center|Légende]]
-|-
 | Description :
 | Texte descriptif ici.
 |-
