@@ -23,7 +23,34 @@ Parmis toute les compétence que le grand Martin Nevot possède il a aussi la ca
 
 En janvier 2017 il s'inscrira pour passer sa thèse qu'il passera le '''Jeudi 9 Novembre 2023 à 14:30'''. Thèse qu'il obtiendra en proposant d'appliquer la fouille de données multidimensionnelles à des données de jeux vidéo
 
-{{GenericBox|Contents=
-Salut les terriens
+{| class="infobox"
+|-
+! colspan="2" | {{{titre}}}
+|-
+| Image :
+| [[Fichier:{{{image}}}|{{{taille_image|200px}}}|center|alt={{{légende}}}|{{{légende}}}]]
+|-
+| Pays :
+| {{{pays}}}
+|-
+| Région :
+| {{{région}}}
+|-
+| Population :
+| {{{population}}}
+|-
+| Superficie :
+| {{{superficie}}}
+|}
+
+{{Infobox Ville
+| titre        = Paris
+| image        = Paris_skyline.jpg
+| légende      = Vue de Paris
+| pays         = France
+| région       = Île-de-France
+| population   = 2 161 000
+| superficie   = 105,4 km²
 }}
+
 
