@@ -27,9 +27,6 @@ En janvier 2017 il s'inscrira pour passer sa thèse qu'il passera le '''Jeudi 9 
 |-
 ! colspan="2" | {{{titre}}}
 |-
-| Image :
-| [[Fichier:{{{image}}}|{{{taille_image|200px}}}|center|alt={{{légende}}}|{{{légende}}}]]
-|-
 | Pays :
 | {{{pays}}}
 |-
@@ -45,7 +42,6 @@ En janvier 2017 il s'inscrira pour passer sa thèse qu'il passera le '''Jeudi 9 
 
 {{Infobox Ville
 | titre        = Paris
-| image        = Paris_skyline.jpg
 | légende      = Vue de Paris
 | pays         = France
 | région       = Île-de-France
