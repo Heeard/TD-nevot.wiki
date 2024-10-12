@@ -29,7 +29,7 @@ Mr Nevot est aussi un vrai [https://fr.wiktionary.org/wiki/globe-trotter#:~:text
 |-
 ! colspan="2" | '''Pays visité'''
 |-
-| [[Asie]]
+| Asie
 | Chine, Japon, Turquie
 |-
 | Europe
